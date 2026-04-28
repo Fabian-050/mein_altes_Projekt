@@ -1,2 +1,2 @@
-# mein_altes_Projekt
-Altes Projekt zum Test
+console.log("Hello from old project, ready for migration!");
+
